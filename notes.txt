@@ -1,0 +1,2 @@
+Progress:
+bencoding.py done, gives decoder(), encoder(), read_torrent_file()
